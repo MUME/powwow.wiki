@@ -6,7 +6,7 @@ Welcome to the powwow wiki!
 
 ### Ubuntu
 ```
-sudo apt install -y build-essential autoconf ncurses5-dev libpcre3-dev
+sudo apt install -y build-essential autoconf ncurses-dev libpcre3-dev
 ./autogen.sh
 sudo make install
 ```
