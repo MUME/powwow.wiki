@@ -1,6 +1,10 @@
 Welcome to the powwow wiki!
 
 # Building powwow
+```
+git clone https://github.com/MUME/powwow.git
+cd powwow
+```
 
 ## Linux
 
