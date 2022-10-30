@@ -34,4 +34,13 @@ perl -pi -e 's#-lpcreposix#-L/usr/local/opt/pcre/lib/ -lpcre_s -L/usr/local/opt/
 1. Use the above Linux instructions to compile powwow
 1. Install MMapper, run, and toggle: Preferences > General > Advanced > Proxy listens on any interface
 1. Restart MMapper
-1. Run the following to connect to MMapper in Windows: `powwow $(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null) 4242`
+1. Run the following to connect to MMapper in Windows:
+```
+powwow $(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null) 4242
+```
+Alternatively, you can also run the command from within powwow itself:
+```
+powwow
+#exe !echo "#connect wsl $(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/nul
+l) 4242O"
+```
