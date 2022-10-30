@@ -42,5 +42,5 @@ Alternatively, you can also run the command from within powwow itself:
 ```
 powwow
 #exe !echo "#connect wsl $(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/nul
-l) 4242O"
+l) 4242"
 ```
