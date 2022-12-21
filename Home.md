@@ -10,6 +10,7 @@ cd powwow
 
 ### Ubuntu
 ```
+sudo apt update
 sudo apt install -y build-essential autoconf ncurses-dev libpcre3-dev
 ./autogen.sh
 sudo make install
