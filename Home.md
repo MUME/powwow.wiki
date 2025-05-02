@@ -19,6 +19,9 @@ sudo make install
 ## Mac
 ```
 brew install ncurses pcre automake pkg-config
+export CPPFLAGS="-I/opt/homebrew/include"
+export LDFLAGS="-L/opt/homebrew/lib"
+export PKG_CONFIG_PATH="/opt/homebrew/lib/pkgconfig"
 ./autogen.sh
 sudo make install
 ```
