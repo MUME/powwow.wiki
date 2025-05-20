@@ -17,6 +17,7 @@ sudo make install
 ```
 
 ## Mac
+Install [brew](https://brew.sh)
 ```
 brew install ncurses pcre automake pkg-config
 export CPPFLAGS="-I/opt/homebrew/include"
